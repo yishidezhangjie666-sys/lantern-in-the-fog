@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lantern in the Fog</title><link rel="icon" href="data:,"><link rel="stylesheet" href="style.css">
+</head><body>
+<main>
+<header class="frame">
+<h1><canvas id="logo" width="120" height="140"></canvas>Lantern <i>in the</i> Fog</h1>
+<div id="stats">
+<label>Level<b id="level"></b></label><label>Time<b id="time"></b></label>
+<label>Steps<b id="steps"></b></label><label>Lamps<b id="lamps"></b></label>
+</div>
+<div class="buttons"><button data-key="p" title="Pause (P)">Ⅱ</button><button data-key="m" title="Sound (M)">♪</button></div>
+</header>
+<section class="frame" id="stage">
+<canvas id="maze"></canvas>
+<div id="banner"></div>
+<div id="veil"><article class="frame"><canvas id="emblem" width="160" height="160"></canvas>
+<h2></h2><div id="detail"></div><button id="begin"></button></article></div>
+</section>
+<aside class="frame">
+<div class="chart">
+<h3>Explored map</h3>
+<canvas id="map" width="600" height="440"></canvas>
+<div id="legend"><span>● You</span><span>♜ Gate</span><span>◆ Lit lamp</span><span>◇ Unlit lamp</span></div>
+</div>
+<div class="kit">
+<h3>Lantern oil <strong id="percent"></strong></h3>
+<div class="gauge"><div></div></div>
+<div class="tools">
+<button data-key="c"><canvas id="chalkIcon" width="100" height="100"></canvas>Chalk <b id="chalk"></b><small>C</small></button>
+<button data-key=" "><canvas id="pulseIcon" width="100" height="100"></canvas>Pulse <b id="pulse"></b><small>Space</small></button>
+</div>
+</div>
+<footer>WASD / Arrows · Move<br>Click a nearby tile or swipe<br><button data-key="r">R · Restart</button> &nbsp; P · Pause &nbsp; M · Mute</footer>
+</aside>
+</main><script type="module" src="src/main.js"></script></body></html>

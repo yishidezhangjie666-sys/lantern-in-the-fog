@@ -1,0 +1,4 @@
+codex-run*.log
+out/
+out2/
+.makefun/
